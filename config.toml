@@ -4,8 +4,8 @@ publishdir = "docs"
 # theme
 # 主题
 theme = "LoveIt"
-# LoveIt v0.4.1 requires Hugo >= 0.146.0 and Dart Sass (also installed in CI).
-# LoveIt v0.4.1 需要 Hugo >= 0.146.0 和 Dart Sass（CI 中也需安装）。
+# LoveIt v0.4.2 requires Hugo >= 0.146.0 and Dart Sass (also installed in CI).
+# LoveIt v0.4.2 需要 Hugo >= 0.146.0 和 Dart Sass（CI 中也需安装）。
 # This site's locale/label configuration requires Hugo >= 0.158.0.
 # 本站使用 locale/label 语言配置，需要 Hugo >= 0.158.0。
 
@@ -408,6 +408,11 @@ ignoreLogs = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
     # whether to enable the fontawesome extended syntax
     # 是否使用 fontawesome 扩展语法
     fontawesome = false
+    # when to load Font Awesome CSS: "auto" | true | false (LoveIt 0.4.2+)
+    # 何时加载 Font Awesome 样式: "auto" | true | false（LoveIt 0.4.2+）
+    # Theme icons (incl. menu fab fa-*) are inlined as SVG; keep auto unless custom layouts need FA CSS.
+    # 主题图标（含菜单 fab fa-*）会内联为 SVG；仅在自定义布局仍依赖 FA 类名时再设 true。
+    fontawesomeCSS = "auto"
     # whether to show link to Raw Markdown content of the content
     # 是否显示原始 Markdown 文档内容的链接
     linkToMarkdown = true
@@ -441,6 +446,12 @@ ignoreLogs = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
       # whether to show the copy button of the code block
       # 是否显示代码块的复制按钮
       copy = true
+      # whether to show line numbers by default (readers can toggle)
+      # 是否默认显示行号（读者可切换）
+      lineNos = true
+      # whether to wrap long lines by default (readers can toggle)
+      # 是否默认自动换行（读者可切换）
+      wrap = false
       # the maximum number of lines of displayed code by default
       # 默认展开显示的代码行数
       maxShownLines = 10
@@ -709,22 +720,15 @@ ignoreLogs = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
     # "assets/data/cdn/"
     # CDN 数据文件名称, 默认不启用
     # ["jsdelivr.yml", "jsdelivr.fastly.yml", "jsdelivr.cloudflare.yml", "unpkg.yml"]
-    # LoveIt v0.4.1 removed cdnjs.yml; use one of the files above.
-    # LoveIt v0.4.1 已移除 cdnjs.yml，请使用上方支持的配置。
+    # LoveIt v0.4.1+ removed cdnjs.yml; use one of the files above.
+    # LoveIt v0.4.1+ 已移除 cdnjs.yml，请使用上方支持的配置。
     # 位于 "themes/LoveIt/assets/data/cdn/" 目录
     # 可以在你的项目下相同路径存放你自己的数据文件:
     # "assets/data/cdn/"
     data = "jsdelivr.yml"
 
-  # Compatibility config
-  # 兼容性设置
-  [params.compatibility]
-    # whether to use the Polyfill service (cdnjs) to be compatible with older browsers
-    # 是否使用 Polyfill 服务 (cdnjs) 来兼容旧式浏览器
-    polyfill = false
-    # whether to use object-fit-images to be compatible with older browsers
-    # 是否使用 object-fit-images 来兼容旧式浏览器
-    objectFit = false
+  # [params.compatibility] polyfill / objectFit were removed in LoveIt 0.4.2 (deleted in 0.5.0).
+  # LoveIt 0.4.2 已废弃 [params.compatibility] 的 polyfill / objectFit（将于 0.5.0 删除）。
 
 # Markup related configuration in Hugo
 # Hugo 解析文档的配置
@@ -785,24 +789,21 @@ ignoreLogs = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
   [privacy.youtube]
     privacyEnhanced = true
 
-# Options to make output .md files
-# 用于输出 Markdown 格式文档的设置
-[mediaTypes]
-  [mediaTypes."text/plain"]
-    suffixes = ["md"]
-
-# Options to make output .md files
-# 用于输出 Markdown 格式文档的设置
-[outputFormats.MarkDown]
+# Output format of llms.txt (https://llmstxt.org/); add "llms" to home outputs to publish it
+# llms.txt 的输出格式 (https://llmstxt.org/)；在 home 的 outputs 中加入 "llms" 以生成它
+[outputFormats.llms]
+  baseName = "llms"
   mediaType = "text/plain"
   isPlainText = true
-  isHTML = false
+  notAlternative = true
 
 # Options to make hugo output files
 # 用于 Hugo 输出文档的设置
+# "markdown" is Hugo's built-in format for each page's .md version (LoveIt 0.4.2+)
+# "markdown" 是 Hugo 内置格式，用于生成页面的 .md 版本（LoveIt 0.4.2+）
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
-  page = ["HTML", "MarkDown"]
+  home = ["HTML", "RSS", "JSON", "llms"]
+  page = ["HTML", "markdown"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML", "RSS"]
 

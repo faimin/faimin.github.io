@@ -59,6 +59,7 @@
 ### 快速启动
 
 - [Tinycast](https://github.com/abue-ammar/tinycast) - Swift，支持安装Raycast插件
+- [Redcast](https://github.com/alesha-pro/redcast) - tinycast fork版本,深度集成 AI
 - [Raycast](https://www.raycast.com/)
 - [asyar](https://github.com/Xoshbin/asyar) - Tauri
 - [Wox](https://github.com/Wox-launcher/Wox)
@@ -337,14 +338,15 @@
 
 ### MenuBar
 
-- [dimble](https://github.com/fif7y/dimble)
-- [HiddenBar](https://github.com/dwarvesf/hidden) - 折叠图标
+- [dimble](https://github.com/fif7y/dimble) - 折叠图标
+- [HiddenBar](https://github.com/dwarvesf/hidden)
 - [Thaw](https://github.com/stonerl/Thaw) - Ice fork
 - [Ice](https://github.com/jordanbaird/Ice)
 - [Dozer](https://github.com/Mortennn/Dozer)
 
 ### 日历
 
+- [白纸日历 (AppStore)](https://apps.apple.com/cn/app/%E7%99%BD%E7%BA%B8%E6%97%A5%E5%8E%86/id6771203171?mt=12)
 - [LunarBar](https://github.com/LunarBar-app/LunarBar)
 - [CalendarX](https://github.com/ZzzM/CalendarX)
 - [Calendr](https://github.com/pakerwreah/Calendr)
@@ -661,6 +663,7 @@
 
 ### 图片压缩
 
+- [zipic](https://zipic.app/cn/)
 - [ImageSmith](https://apps.apple.com/cn/app/imagesmith-%E5%9B%BE%E7%89%87%E5%8E%8B%E7%BC%A9%E4%B8%93%E5%AE%B6/id1623828135?mt=12)
 - [Imago](https://github.com/meowtec/imgo)
 - [Crunch](https://github.com/chrissimpkins/Crunch)
@@ -721,7 +724,8 @@
 
 ### 文件diff
 
-- [Kaleidoscope](https://kaleidoscope.app/) - 文件`diff`
+- [DiffCode](https://github.com/ihou/DiffCode)
+- [Kaleidoscope](https://kaleidoscope.app/)
 
 ### 数据库
 

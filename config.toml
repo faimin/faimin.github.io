@@ -536,17 +536,20 @@ ignoreLogs = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
     # 评论系统设置
     [params.page.comment]
       enable = true
+      # the comment system of the pages; one of "disqus", "gitalk", "valine", "facebook",
+      # "telegram", "commento", "utterances", "giscus", "waline", "twikoo", "mastodon",
+      # "comentario" and "remark42"; none when empty
+      # 页面使用的评论系统; 为空时不显示评论
+      type = "giscus"
       # Disqus comment config (https://disqus.com/)
       # Disqus 评论系统设置 (https://disqus.com/)
       [params.page.comment.disqus]
-        enable = false
         # Disqus shortname to use Disqus in posts
         # Disqus 的 shortname，用来在文章中启用 Disqus 评论系统
         shortname = ""
       # Gitalk comment config (https://github.com/gitalk/gitalk)
       # Gitalk 评论系统设置 (https://github.com/gitalk/gitalk)
       [params.page.comment.gitalk]
-        enable = false
         owner = ""
         repo = ""
         clientId = ""
@@ -554,11 +557,9 @@ ignoreLogs = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
       # Retired Valine backend; the replacement is configured under giscus below.
       # 停用旧 Valine 后端，替代方案在下方 giscus 中配置。
       [params.page.comment.valine]
-        enable = false
       # Facebook comment config (https://developers.facebook.com/docs/plugins/comments)
       # Facebook 评论系统设置 (https://developers.facebook.com/docs/plugins/comments)
       [params.page.comment.facebook]
-        enable = false
         width = "100%"
         numPosts = 10
         appId = ""
@@ -568,7 +569,6 @@ ignoreLogs = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
       # Telegram comments config (https://comments.app/)
       # Telegram comments 评论系统设置 (https://comments.app/)
       [params.page.comment.telegram]
-        enable = false
         siteID = ""
         limit = 5
         height = ""
@@ -579,11 +579,9 @@ ignoreLogs = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
       # Commento comment config (https://commento.io/)
       # Commento comment 评论系统设置 (https://commento.io/)
       [params.page.comment.commento]
-        enable = false
       # utterances comment config (https://utteranc.es/)
       # utterances comment 评论系统设置 (https://utteranc.es/)
       [params.page.comment.utterances]
-        enable = false
         # owner/repo
         repo = ""
         issueTerm = "pathname"
@@ -595,7 +593,6 @@ ignoreLogs = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
       [params.page.comment.giscus]
         # Configured from the generated giscus script for the dedicated comments repository.
         # 根据 giscus 生成的脚本配置，使用独立评论仓库。
-        enable = true
         repo = "faimin/ZDBlogGiscus"
         repoId = "R_kgDOV9vEeA"
         category = "Announcements"

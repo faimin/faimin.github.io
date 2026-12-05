@@ -715,6 +715,7 @@
 - [foldgit](https://github.com/dufu1991/foldgit)
 - [Changes](https://github.com/maoyama/Changes) - Swift
 - [git-cowork](https://github.com/michael-smao/git-cowork) - 利用git进行codereview
+- [geetree](https://github.com/cmzy/geetree) - gpui
 
   > 开源的还有[Xit](https://github.com/Uncommon/Xit)、[GitUp](https://github.com/git-up/GitUp)，收费的有`Tower`、`Sublime Merge`、`GitKraken`
 
@@ -724,7 +725,8 @@
 
 ### 文件diff
 
-- [DiffCode](https://github.com/ihou/DiffCode)
+- [DiffCode](https://github.com/ihou/DiffCode) - swift
+- [geecompare](https://github.com/cmzy/geecompare) - gpui
 - [Kaleidoscope](https://kaleidoscope.app/)
 
 ### 数据库

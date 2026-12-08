@@ -531,8 +531,6 @@
 
 ### CI
 
-- [contained-app](https://github.com/tdeverx/contained-app) - Apple Container
-- [macos](https://github.com/dockur/macos) - MacOS Docker container
 - [maestro](https://github.com/mobile-dev-inc/maestro)
 - [Detox](https://github.com/wix/Detox)
 - [xcbeautify](https://github.com/cpisciotta/xcbeautify)
@@ -744,6 +742,7 @@
 
 ### Docker
 
+- [Kiri](https://github.com/libracoder/kiri/)
 - [OrbStack](https://orbstack.dev/)
 - [dockyard](https://github.com/ropali/dockyard)
 

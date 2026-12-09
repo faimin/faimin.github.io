@@ -66,7 +66,6 @@
 - [Vicinae](https://github.com/vicinaehq/vicinae) - QT
 - [fast-forward](https://github.com/gaauwe/fast-forward) - Rust GPUI
 - [rustcast](https://github.com/RustCastLabs/rustcast)
-- [asyar](https://github.com/Xoshbin/asyar) - Tauri
 - [ZTools](https://github.com/ZToolsCenter/ZTools) - uTools替代品
 - [Alfred](https://www.alfredapp.com/)
   - [alfred-workflows](https://github.com/zenorocha/alfred-workflows)
@@ -225,10 +224,13 @@
 ### Markdown
 
 - [typst](https://github.com/typst/typst)
+- [Plinth](https://github.com/DEEIX-AI/plinth) - Winc家族
+- [MarkText](https://github.com/marktext/marktext)
+- [MarkEdit](https://github.com/MarkEdit-app/MarkEdit) - Swift原生
 - [quarkdown](https://github.com/iamgio/quarkdown)
+- [quiet-md](https://github.com/s1dashu/quiet-md)
 - [MarkFlowy](https://github.com/drl990114/MarkFlowy)
 - [mdx-notes](https://github.com/maqi1520/mdx-notes)
-- [MarkText](https://github.com/marktext/marktext)
 
 ### 阅读
 

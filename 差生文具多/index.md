@@ -228,7 +228,7 @@
 - [MarkText](https://github.com/marktext/marktext)
 - [MarkEdit](https://github.com/MarkEdit-app/MarkEdit) - Swift原生
 - [quarkdown](https://github.com/iamgio/quarkdown)
-- [quiet-md](https://github.com/s1dashu/quiet-md)
+- [Quiet](https://github.com/s1dashu/quiet-md)
 - [MarkFlowy](https://github.com/drl990114/MarkFlowy)
 - [mdx-notes](https://github.com/maqi1520/mdx-notes)
 
@@ -411,6 +411,7 @@
 ### NTFS
 
 - [NTFSTool](https://github.com/ntfstool/ntfstool)
+- [ezNTFS](https://github.com/ixiehao/ezNTFS)
 - [mounty](https://mounty.app/)
 
 ### Hosts

@@ -4,8 +4,8 @@ publishdir = "docs"
 # theme
 # 主题
 theme = "LoveIt"
-# LoveIt v0.4.2 requires Hugo >= 0.146.0 and Dart Sass (also installed in CI).
-# LoveIt v0.4.2 需要 Hugo >= 0.146.0 和 Dart Sass（CI 中也需安装）。
+# LoveIt v0.4.3 requires Hugo >= 0.146.0; Dart Sass only if you customize styles or use the style shortcode.
+# LoveIt v0.4.3 需要 Hugo >= 0.146.0；仅在自定义样式或使用 style shortcode 时才需要 Dart Sass。
 # This site's locale/label configuration requires Hugo >= 0.158.0.
 # 本站使用 locale/label 语言配置，需要 Hugo >= 0.158.0。
 
@@ -206,22 +206,19 @@ ignoreLogs = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
     # modern SVG favicon to use in place of older style .png and .ico files
     # 更现代的 SVG 网站图标, 可替代旧的 .png 和 .ico 文件
     svgFavicon = "/logo/avatar.gif"
-    # Android browser theme color
-    # Android 浏览器主题色
+    # browser theme color in the light theme
+    # 浅色主题下的浏览器主题色
     themeColor = "#ffffff"
-    # Safari mask icon color
-    # Safari 图标颜色
-    iconColor = "#5bbad5"
-    # Windows v8-11 tile color
-    # Windows v8-11 磁贴颜色
-    tileColor = "#da532c"
+    # browser theme color in the dark theme
+    # 深色主题下的浏览器主题色
+    themeColorDark = "#1b1c20"
 
   # Search config
   # 搜索配置
   [params.search]
     enable = true
-    # type of search engine ["lunr", "algolia", "fuse", "pagefind"]
-    # 搜索引擎的类型 ["lunr", "algolia", "fuse", "pagefind"]
+    # type of search engine ["fuse", "algolia", "pagefind"] (lunr removed in LoveIt 0.4.3)
+    # 搜索引擎的类型 ["fuse", "algolia", "pagefind"]（LoveIt 0.4.3 已移除 lunr）
     type = "pagefind"
     # max index length of the chunked content
     # 文章内容最长索引长度
@@ -261,11 +258,15 @@ ignoreLogs = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
       # Pagefind 基础路径（hugo 构建后运行: npx pagefind --site docs --output-subdir _pagefind）
       basePath = "/_pagefind/"
 
+  # Image config (LoveIt 0.4.3+: responsive WebP srcset)
+  # 图片配置（LoveIt 0.4.3+：响应式 WebP srcset）
   [params.image]
-    # 缓存图片链接到本地
-    cacheRemote = true
-    # 图片缩放和优化
-    optimise = true
+    # widths in pixels of the WebP copies in the srcset of content images
+    # 内容图片 srcset 中 WebP 副本的宽度（像素），从小到大；[] 关闭副本
+    widths = [480, 768, 1024, 1440, 1920]
+    # sizes attribute ("" uses the width of the theme content column)
+    # sizes 属性（"" 使用主题内容栏宽度）
+    sizes = ""
 
   # Home page config
   # 主页信息设置
@@ -350,7 +351,6 @@ ignoreLogs = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
     Steam = ""
     Twitch = ""
     Strava = ""
-    Skype = ""
     Whatsapp = ""
     Zhihu = ""
     Douban = ""
@@ -361,7 +361,6 @@ ignoreLogs = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
     Behance = ""
     Dribbble = ""
     Wordpress = ""
-    Vine = ""
     Googlescholar = ""
     Researchgate = ""
     Mastodon = ""

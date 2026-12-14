@@ -11,38 +11,42 @@ defaults:
     shell: bash
 
 jobs:
-  deploy: 
+  deploy:
     runs-on: ubuntu-latest
     permissions:
       contents: write
     concurrency:
       group: ${{ github.workflow }}-${{ github.ref }}
+      cancel-in-progress: true
     steps:
-      - uses: actions/checkout@v4	
+      - uses: actions/checkout@v7
         with:
-          submodules: true  # Fetch Hugo themes (true OR recursive) 
-          fetch-depth: 0 
+          submodules: true  # Fetch Hugo themes (true OR recursive)
+          fetch-depth: 0    # Full history for enableGitInfo / .Lastmod
 
       # - name: Setup pnpm
-      #   uses: pnpm/action-setup@v4
+      #   uses: pnpm/action-setup@v6
       #   with:
       #     version: latest
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 'lts/*'  
+          node-version: 'lts/*'
           # cache: 'pnpm'
 
       # - name: Install dependencies
       #   run: pnpm install
 
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v3	
+        uses: peaceiris/actions-hugo@v3
         with:
           hugo-version: 'latest'
           # hugo-version: '0.169.0'
           extended: true
+          # Optional: pin Dart Sass here if you customize SCSS / style shortcode.
+          # 若自定义 SCSS 或使用 style shortcode，可在此固定 Dart Sass 版本。
+          # dart-sass-version: '1.108.2'
 
       # LoveIt 0.4.3+ ships prebuilt CSS; Dart Sass is only needed for custom styles / style shortcode.
       # LoveIt 0.4.3+ 自带预编译 CSS；仅自定义样式或 style shortcode 时才需要 Dart Sass。

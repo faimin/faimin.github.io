@@ -4,7 +4,7 @@ date: 2016-03-01T20:55:20+08:00
 lastmod: 2020-11-18T20:55:20+08:00
 draft: false
 authorLink: "https://github.com/faimin"
-description: ""
+description: "Swift笔记"
 tags: ["iOS", "swift"]
 categories: ["学习笔记"]
 
@@ -13,6 +13,7 @@ featuredImage: "/images/opensource/swift/dog.jpg"
 featuredImagePreview: "/images/opensource/swift/dog.jpg"
 ---
 
+<!--more-->
 
 ## 函数
 

@@ -14,6 +14,8 @@ featuredImagePreview: "/images/git/git.png"
 ---
 
 
+<!--more-->
+
 ## Git备忘录
 
 #### 覆盖最近一次commit

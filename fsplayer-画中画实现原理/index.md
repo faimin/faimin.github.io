@@ -3,6 +3,7 @@
 
 **Picture-in-Picture**实现
 
+<!--more-->
 
   >本文是 Kimi 对 [FSPlayer](https://github.com/debugly/fsplayer) 画中画的分析
 

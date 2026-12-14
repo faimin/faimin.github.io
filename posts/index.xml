@@ -1,105 +1,11 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>所有文章 - Zero.D.Saber</title><link>https://faimin.github.io/posts/</link><description>所有文章 | Zero.D.Saber</description><generator>Hugo -- gohugo.io</generator><language>zh-Hans-CN</language><managingEditor>fuxianchao2009@163.com (Zero.D.Saber)</managingEditor><webMaster>fuxianchao2009@163.com (Zero.D.Saber)</webMaster><copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright><lastBuildDate>Mon, 07 Dec 2026 17:40:00 +0800</lastBuildDate><atom:link href="https://faimin.github.io/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>差生文具多</title><link>https://faimin.github.io/%E5%B7%AE%E7%94%9F%E6%96%87%E5%85%B7%E5%A4%9A/</link><pubDate>Mon, 29 Aug 2022 10:49:11 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/%E5%B7%AE%E7%94%9F%E6%96%87%E5%85%B7%E5%A4%9A/</guid><description>工欲善其事，必先利其器</description></item><item><title>Swift解惑</title><link>https://faimin.github.io/swift%E8%A7%A3%E6%83%91/</link><pubDate>Tue, 26 Jul 2022 16:23:10 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/swift%E8%A7%A3%E6%83%91/</guid><description>&lt;div class="featured-image">
                 &lt;img src="https://faimin.github.io/images/opensource/swift/naruto.jpg" referrerpolicy="no-referrer">
-            &lt;/div>记录Swift语言中的一些疑惑</description></item><item><title>iOS源码阅读笔记</title><link>https://faimin.github.io/ios%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</link><pubDate>Thu, 09 Jun 2022 17:06:35 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/ios%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</guid><description>&lt;p>源码学习笔记&lt;/p></description></item><item><title>FSPlayer 画中画实现原理</title><link>https://faimin.github.io/fsplayer-%E7%94%BB%E4%B8%AD%E7%94%BB%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86/</link><pubDate>Mon, 07 Dec 2026 17:40:00 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/fsplayer-%E7%94%BB%E4%B8%AD%E7%94%BB%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86/</guid><description><![CDATA[<p><strong>Picture-in-Picture</strong>实现</p>
-<blockquote>
-<p>本文是 Kimi 对 <a href="https://github.com/debugly/fsplayer" target="_blank" rel="noopener noreferrer ">FSPlayer</a> 画中画的分析</p>
-</blockquote>
-<h2 id="fsplayer-画中画实现架构">FSPlayer 画中画实现架构</h2>
-<p>FSPlayer 基于 <strong>ijkplayer</strong> 构建，使用 FFmpeg 8 解码，其画中画实现采用了 <strong>AVSampleBufferDisplayLayer 桥接方案</strong>，将 FFmpeg 解码的视频帧通过 Metal 渲染后，喂给系统的 <code>AVSampleBufferDisplayLayer</code>，再由 <code>AVPictureInPictureController</code> 托管。</p>]]></description></item><item><title>Git备忘录</title><link>https://faimin.github.io/git%E5%A4%87%E5%BF%98%E5%BD%95/</link><pubDate>Sat, 07 Sep 2024 18:50:00 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/git%E5%A4%87%E5%BF%98%E5%BD%95/</guid><description><![CDATA[<div class="featured-image">
-                <img src="https://faimin.github.io/images/git/git.png" referrerpolicy="no-referrer">
-            </div><h2 id="git备忘录">Git备忘录</h2>
-<h4 id="覆盖最近一次commit">覆盖最近一次commit</h4>
-<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
-    <div class="code-header language-bash">
-        <button type="button" class="code-title link-like" aria-expanded="true" aria-label="bash"><svg class="icon arrow" viewBox="0 0 256 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></button>
-        <span class="ellipses"><svg class="icon" viewBox="0 0 448 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 256a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm168 0a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm224-56a56 56 0 1 1 0 112 56 56 0 1 1 0-112z"/></svg></span>
-        <button type="button" class="line-numbers-toggle link-like" title="行号" aria-label="行号" aria-pressed="true"><svg class="icon" viewBox="0 0 512 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 72C0 58.8 10.7 48 24 48l48 0c13.3 0 24 10.7 24 24l0 104 24 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-96 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l24 0 0-80-24 0C10.7 96 0 85.3 0 72zM30.4 301.2C41.8 292.6 55.7 288 70 288l4.9 0c33.7 0 61.1 27.4 61.1 61.1 0 19.6-9.4 37.9-25.2 49.4l-24 17.5 33.2 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-90.7 0C13.1 464 0 450.9 0 434.7 0 425.3 4.5 416.5 12.1 411l70.5-51.3c3.4-2.5 5.4-6.4 5.4-10.6 0-7.2-5.9-13.1-13.1-13.1L70 336c-3.9 0-7.7 1.3-10.8 3.6L38.4 355.2c-10.6 8-25.6 5.8-33.6-4.8S-1 324.8 9.6 316.8l20.8-15.6zM224 64l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg></button>
-        <button type="button" class="wrap-toggle link-like" title="自动换行" aria-label="自动换行" aria-pressed="false"><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="1.25em" height="1em" aria-hidden="true"><path d="M2 3.5h12M2 8h9.25a2.5 2.5 0 0 1 0 5H8M2 12.5h3.5M9.75 11.25 8 13l1.75 1.75"/></svg></button>
-        <button type="button" class="copy link-like" title="复制到剪贴板" aria-label="复制到剪贴板" data-copied="成功" data-copy-failed="失败"><svg class="icon" viewBox="0 0 448 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M384 336l-192 0c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l133.5 0c4.2 0 8.3 1.7 11.3 4.7l58.5 58.5c3 3 4.7 7.1 4.7 11.3L400 320c0 8.8-7.2 16-16 16zM192 384l192 0c35.3 0 64-28.7 64-64l0-197.5c0-17-6.7-33.3-18.7-45.3L370.7 18.7C358.7 6.7 342.5 0 325.5 0L192 0c-35.3 0-64 28.7-64 64l0 256c0 35.3 28.7 64 64 64zM64 128c-35.3 0-64 28.7-64 64L0 448c0 35.3 28.7 64 64 64l192 0c35.3 0 64-28.7 64-64l0-16-48 0 0 16c0 8.8-7.2 16-16 16L64 464c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l16 0 0-48-16 0z"/></svg></button><span class="copy-status" role="status"></span>
-    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git commit --amend -m <span class="s2">&#34;message&#34;</span></span></span></code></pre></div></div>
-<h4 id="合并多个commit">合并多个commit</h4>
-<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
-    <div class="code-header language-bash">
-        <button type="button" class="code-title link-like" aria-expanded="true" aria-label="bash"><svg class="icon arrow" viewBox="0 0 256 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></button>
-        <span class="ellipses"><svg class="icon" viewBox="0 0 448 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 256a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm168 0a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm224-56a56 56 0 1 1 0 112 56 56 0 1 1 0-112z"/></svg></span>
-        <button type="button" class="line-numbers-toggle link-like" title="行号" aria-label="行号" aria-pressed="true"><svg class="icon" viewBox="0 0 512 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M0 72C0 58.8 10.7 48 24 48l48 0c13.3 0 24 10.7 24 24l0 104 24 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-96 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l24 0 0-80-24 0C10.7 96 0 85.3 0 72zM30.4 301.2C41.8 292.6 55.7 288 70 288l4.9 0c33.7 0 61.1 27.4 61.1 61.1 0 19.6-9.4 37.9-25.2 49.4l-24 17.5 33.2 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-90.7 0C13.1 464 0 450.9 0 434.7 0 425.3 4.5 416.5 12.1 411l70.5-51.3c3.4-2.5 5.4-6.4 5.4-10.6 0-7.2-5.9-13.1-13.1-13.1L70 336c-3.9 0-7.7 1.3-10.8 3.6L38.4 355.2c-10.6 8-25.6 5.8-33.6-4.8S-1 324.8 9.6 316.8l20.8-15.6zM224 64l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 160l256 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-256 0c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg></button>
-        <button type="button" class="wrap-toggle link-like" title="自动换行" aria-label="自动换行" aria-pressed="false"><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="1.25em" height="1em" aria-hidden="true"><path d="M2 3.5h12M2 8h9.25a2.5 2.5 0 0 1 0 5H8M2 12.5h3.5M9.75 11.25 8 13l1.75 1.75"/></svg></button>
-        <button type="button" class="copy link-like" title="复制到剪贴板" aria-label="复制到剪贴板" data-copied="成功" data-copy-failed="失败"><svg class="icon" viewBox="0 0 448 512" fill="currentColor" width="1.25em" height="1em" aria-hidden="true"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path d="M384 336l-192 0c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l133.5 0c4.2 0 8.3 1.7 11.3 4.7l58.5 58.5c3 3 4.7 7.1 4.7 11.3L400 320c0 8.8-7.2 16-16 16zM192 384l192 0c35.3 0 64-28.7 64-64l0-197.5c0-17-6.7-33.3-18.7-45.3L370.7 18.7C358.7 6.7 342.5 0 325.5 0L192 0c-35.3 0-64 28.7-64 64l0 256c0 35.3 28.7 64 64 64zM64 128c-35.3 0-64 28.7-64 64L0 448c0 35.3 28.7 64 64 64l192 0c35.3 0 64-28.7 64-64l0-16-48 0 0 16c0 8.8-7.2 16-16 16L64 464c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l16 0 0-48-16 0z"/></svg></button><span class="copy-status" role="status"></span>
-    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git rebase -i <span class="o">[</span>startpoint<span class="o">]</span> <span class="o">[</span>endpoint<span class="o">]</span>
-</span></span><span class="line"><span class="cl">$ git rebase -i HEAD~2 <span class="c1"># 合并最近两次提交</span></span></span></code></pre></div></div>
-<p><code>endpoint</code>默认为当前分支指向的<code>HEAD</code>节点。参数<code>-i</code>表示<code>interactive(交互)</code>，该命令执行之后会进入一个<code>vim</code>的交互编辑界面，下面会有一些参数的说明：</p>]]></description></item><item><title>fishhook查找过程</title><link>https://faimin.github.io/fishhook%E6%9F%A5%E6%89%BE%E8%BF%87%E7%A8%8B/</link><pubDate>Sat, 24 Aug 2024 17:37:00 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/fishhook%E6%9F%A5%E6%89%BE%E8%BF%87%E7%A8%8B/</guid><description><![CDATA[<div class="featured-image">
+            &lt;/div>记录Swift语言中的一些疑惑</description></item><item><title>iOS源码阅读笔记</title><link>https://faimin.github.io/ios%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</link><pubDate>Thu, 09 Jun 2022 17:06:35 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/ios%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</guid><description>&lt;p>源码学习笔记&lt;/p></description></item><item><title>FSPlayer 画中画实现原理</title><link>https://faimin.github.io/fsplayer-%E7%94%BB%E4%B8%AD%E7%94%BB%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86/</link><pubDate>Mon, 07 Dec 2026 17:40:00 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/fsplayer-%E7%94%BB%E4%B8%AD%E7%94%BB%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86/</guid><description>&lt;p>&lt;strong>Picture-in-Picture&lt;/strong>实现&lt;/p></description></item><item><title>Git备忘录</title><link>https://faimin.github.io/git%E5%A4%87%E5%BF%98%E5%BD%95/</link><pubDate>Sat, 07 Sep 2024 18:50:00 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/git%E5%A4%87%E5%BF%98%E5%BD%95/</guid><description>&lt;div class="featured-image">
+                &lt;img src="https://faimin.github.io/images/git/git.png" referrerpolicy="no-referrer">
+            &lt;/div>Git不常用命令备忘录</description></item><item><title>fishhook查找过程</title><link>https://faimin.github.io/fishhook%E6%9F%A5%E6%89%BE%E8%BF%87%E7%A8%8B/</link><pubDate>Sat, 24 Aug 2024 17:37:00 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/fishhook%E6%9F%A5%E6%89%BE%E8%BF%87%E7%A8%8B/</guid><description><![CDATA[<div class="featured-image">
                 <img src="https://faimin.github.io/images/fishhook/macho.jpg" referrerpolicy="no-referrer">
             </div><p>fishhook实现原理</p>]]></description></item><item><title>HTTPS加密过程</title><link>https://faimin.github.io/https%E5%8A%A0%E5%AF%86%E8%BF%87%E7%A8%8B/</link><pubDate>Thu, 22 Aug 2024 14:08:00 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/https%E5%8A%A0%E5%AF%86%E8%BF%87%E7%A8%8B/</guid><description>&lt;p>HTTPS加密过程&lt;/p></description></item><item><title>前端开发环境配置</title><link>https://faimin.github.io/%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE/</link><pubDate>Tue, 30 Jan 2024 12:38:00 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE/</guid><description>&lt;p>前端开发环境配置踩坑记录&lt;/p></description></item><item><title>React笔记</title><link>https://faimin.github.io/react%E7%AC%94%E8%AE%B0/</link><pubDate>Sun, 14 Jan 2024 01:38:00 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/react%E7%AC%94%E8%AE%B0/</guid><description>&lt;div class="featured-image">
                 &lt;img src="https://faimin.github.io/images/reactnative/react_native.webp" referrerpolicy="no-referrer">
-            &lt;/div>记录React Native学习过程中的一点收获</description></item><item><title>优秀文章</title><link>https://faimin.github.io/%E5%A4%87%E6%88%98%E8%B5%84%E6%96%99/</link><pubDate>Tue, 25 Oct 2022 20:03:42 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/%E5%A4%87%E6%88%98%E8%B5%84%E6%96%99/</guid><description><![CDATA[<div class="featured-image">
-                <img src="https://faimin.github.io/images/other/interview.jpg" referrerpolicy="no-referrer">
-            </div><h2 id="优秀文章">优秀文章</h2>
-<h3 id="计算机基础">计算机基础</h3>
-<ul>
-<li><a href="https://mp.weixin.qq.com/s/YpJa3LeTFz9UFOUcs5Bitg" target="_blank" rel="noopener noreferrer ">iOS Memory内存详解</a></li>
-<li><a href="https://www.bilibili.com/video/BV1xf4y127AJ" target="_blank" rel="noopener noreferrer ">【精华】程序员的自我修养视频教程</a></li>
-<li><a href="https://tech.meituan.com/2024/07/19/multi-threading-and-multi-thread-synchronization.html" target="_blank" rel="noopener noreferrer ">基本功 | 一文讲清多线程和多线程同步</a></li>
-</ul>
-<h3 id="ui">UI</h3>
-<ul>
-<li><a href="https://juejin.cn/post/6844903493640290311" target="_blank" rel="noopener noreferrer ">iOS触摸事件全家桶</a></li>
-<li><a href="https://mp.weixin.qq.com/s/-ZMCk0_Mc1xKth32GI_mPA" target="_blank" rel="noopener noreferrer ">移动端渲染原理浅析</a></li>
-<li><a href="https://juejin.cn/post/7078881864030617607" target="_blank" rel="noopener noreferrer ">iOS渲染原理</a></li>
-</ul>
-<h3 id="runtimerunloop">Runtime/Runloop</h3>
-<ul>
-<li><a href="https://faimin.github.io/ios%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/" target="_blank" rel="noopener noreferrer ">iOS源码阅读笔记</a></li>
-<li><a href="https://www.dllhook.com/post/238.html" target="_blank" rel="noopener noreferrer ">dyld详解</a></li>
-<li><a href="https://juejin.cn/post/6936173181321347102" target="_blank" rel="noopener noreferrer ">iOS之武功秘籍</a></li>
-<li><a href="https://juejin.cn/post/6937300616184070174#heading-30" target="_blank" rel="noopener noreferrer ">AutoReleasePool自动释放池</a></li>
-<li><a href="https://github.com/pro648/tips/blob/master/sources/Block%E7%9A%84%E6%9C%AC%E8%B4%A8.md" target="_blank" rel="noopener noreferrer ">Block的本质</a></li>
-<li><a href="https://github.com/tripleCC/Laboratory/blob/5064a0f4e7c26ea5b71b8b3d7b1a64121f0c6ea9/BlockStrongReferenceObject/README.md" target="_blank" rel="noopener noreferrer ">Block捕获实体引用</a></li>
-<li><a href="https://mp.weixin.qq.com/s/dcQrR4knN0aGDPy2hsrgmg" target="_blank" rel="noopener noreferrer ">图解fishhook原理</a></li>
-<li><a href="https://blog.ibireme.com/2015/05/18/runloop/" target="_blank" rel="noopener noreferrer ">深入理解runloop</a>
-<ul>
-<li><a href="https://github.com/apple/swift-corelibs-foundation/blob/main/Sources/CoreFoundation/CFRunLoop.c" target="_blank" rel="noopener noreferrer ">CFRunLoop.c源码</a></li>
-</ul>
-</li>
-<li><a href="https://www.cnblogs.com/zyzmlc/p/14087616.html" target="_blank" rel="noopener noreferrer ">029:runloop</a></li>
-</ul>
-<h3 id="performance">Performance</h3>
-<ul>
-<li><a href="https://github.com/FantasticLBP/knowledge-kit/blob/master/Chapter1%20-%20iOS/1.74.md" target="_blank" rel="noopener noreferrer ">带你打造一套APM监控系统</a></li>
-<li><a href="https://juejin.cn/post/7056451940326047758" target="_blank" rel="noopener noreferrer ">iOS APP包瘦身真没你想的那么难，难得是业务！！！</a></li>
-<li><a href="https://juejin.cn/post/7037454684453339144" target="_blank" rel="noopener noreferrer ">iOS写一个死锁检测</a></li>
-<li><a href="https://juejin.cn/post/6844903944867545096" target="_blank" rel="noopener noreferrer ">iOS卡顿监测方案总结</a></li>
-</ul>
-<h3 id="crash">Crash</h3>
-<ul>
-<li><a href="https://blog.csdn.net/u014600626/article/details/119517507" target="_blank" rel="noopener noreferrer ">iOS crash分类：Mach异常、Unix信号和NSException异常</a></li>
-<li><a href="https://tenloy.github.io/2021/08/01/Crash-Monitor.html#%E4%B8%89%E3%80%81%E6%8D%95%E8%8E%B7-%E2%80%94-Mach%E5%BC%82%E5%B8%B8%E4%B8%8EUnix%E4%BF%A1%E5%8F%B7%E5%BC%82%E5%B8%B8" target="_blank" rel="noopener noreferrer ">iOS崩溃监控与分析</a></li>
-<li><a href="https://juejin.cn/post/7142656591139962888" target="_blank" rel="noopener noreferrer ">你真的懂iOS的异常捕获吗？</a></li>
-<li><a href="https://www.jianshu.com/p/3f6775c02257" target="_blank" rel="noopener noreferrer ">iOS Crash崩溃异常捕获</a></li>
-<li><a href="https://zhang759740844.github.io/2019/10/25/kscrash/" target="_blank" rel="noopener noreferrer ">iOS Crash 收集框架 KSCrash 源码解析(上)</a></li>
-<li><a href="https://juejin.cn/post/7130440973293158431" target="_blank" rel="noopener noreferrer ">关于KSCrash的一些整理(干货满满) </a></li>
-<li><a href="https://juejin.cn/post/6910791727670362125" target="_blank" rel="noopener noreferrer ">BSBackTracelogger学习笔记  (汇编学习)</a></li>
-</ul>
-<h3 id="foundation原理">Foundation原理</h3>
-<ul>
-<li><a href="https://github.com/microsoft/WinObjC/blob/develop/Frameworks/Foundation/NSNotificationCenter.mm" target="_blank" rel="noopener noreferrer ">通知中心</a></li>
-</ul>
-<h3 id="network">Network</h3>
-<ul>
-<li>
-<p><a href="https://juejin.cn/post/6844903951335178248" target="_blank" rel="noopener noreferrer ">计算机网络太难了？了解这一篇就够了</a></p>
-</li>
-<li>
-<p><a href="https://juejin.cn/post/6857287743966281736" target="_blank" rel="noopener noreferrer ">「查缺补漏」巩固你的HTTP知识体系</a></p>
-</li>
-<li>
-<p><a href="https://blog.csdn.net/m0_37621078/article/details/106006303" target="_blank" rel="noopener noreferrer ">Web技术（五）：HTTP/2 是如何解决HTTP/1.1 性能瓶颈的？</a></p>
-</li>
-<li>
-<p><a href="https://blog.csdn.net/m0_37621078/article/details/106506532" target="_blank" rel="noopener noreferrer ">Web技术（六）：QUIC 是如何解决TCP 性能瓶颈的？</a></p>
-</li>
-<li>
-<p><a href="https://www.bilibili.com/video/BV1kV411j7hA/" target="_blank" rel="noopener noreferrer ">一条视频讲清楚TCP协议与UDP协议-什么是三次握手与四次挥手</a></p>
-<div class="bilibili"><iframe src="//player.bilibili.com/player.html?bvid=BV1kV411j7hA&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe></div>
-
-</li>
-</ul>]]></description></item></channel></rss>
+            &lt;/div>记录React Native学习过程中的一点收获</description></item><item><title>优秀文章</title><link>https://faimin.github.io/%E5%A4%87%E6%88%98%E8%B5%84%E6%96%99/</link><pubDate>Tue, 25 Oct 2022 20:03:42 +0800</pubDate><author>fuxianchao2009@163.com (Zero.D.Saber)</author><guid>https://faimin.github.io/%E5%A4%87%E6%88%98%E8%B5%84%E6%96%99/</guid><description>&lt;div class="featured-image">
+                &lt;img src="https://faimin.github.io/images/other/interview.jpg" referrerpolicy="no-referrer">
+            &lt;/div>面试准备</description></item></channel></rss>

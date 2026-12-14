@@ -23,7 +23,7 @@
 - [代码技巧](https://faimin.github.io/%E4%BB%A3%E7%A0%81%E6%8A%80%E5%B7%A7/index.md): 代码技巧
 - [CocoaPods笔记](https://faimin.github.io/cocoapods%E6%8A%80%E5%B7%A7/index.md)
 - [ReactiveCocoa部分简析](https://faimin.github.io/reactivecocoa%E5%87%BD%E6%95%B0%E5%AE%9E%E7%8E%B0%E7%AE%80%E6%9E%90/index.md): 简析`ReactiveCocoa`中的几个函数
-- [Swift学习笔记](https://faimin.github.io/swift%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/index.md)
+- [Swift学习笔记](https://faimin.github.io/swift%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/index.md): Swift笔记
 
 ## Abouts
 

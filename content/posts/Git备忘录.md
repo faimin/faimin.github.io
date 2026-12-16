@@ -3,7 +3,6 @@ title: "Git备忘录"
 date: 2024-09-07T18:50:00+08:00
 lastmod: 2026-07-05T11:30:00+08:00
 draft: false
-authorLink: "https://github.com/faimin"
 description: "Git不常用命令备忘录"
 tags: ["git"]
 categories: ["git"]

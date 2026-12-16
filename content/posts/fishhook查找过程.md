@@ -3,7 +3,6 @@ title: "fishhook查找过程"
 date: 2024-08-24T17:37:00+08:00
 lastmod: 2024-08-24T17:37:00+08:00
 draft: false
-authorLink: "https://github.com/faimin"
 description: ""
 tags: ["macho", "fishhook"]
 categories: ["macho"]

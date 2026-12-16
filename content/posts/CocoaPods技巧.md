@@ -3,7 +3,6 @@ title: "CocoaPods笔记"
 date: 2016-11-21T11:40:00+08:00
 lastmod: 2025-12-29T12:21:00+08:00
 draft: false
-authorLink: "https://github.com/faimin"
 description: ""
 tags: ["iOS", "CocoaPods", "tips"]
 categories: ["Tips"]

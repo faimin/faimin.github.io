@@ -3,7 +3,6 @@ title: "Block捕获原理探究"
 date: 2018-08-17T12:10:41+08:00
 lastmod: 2024-08-18T00:02:00+08:00
 draft: false
-authorLink: "https://github.com/faimin"
 description: "探索block变量捕获的原理"
 tags: ["iOS", "block"]
 categories: ["实现原理"]

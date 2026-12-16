@@ -3,7 +3,6 @@ title: "React笔记"
 date: 2024-01-14T01:38:00+08:00
 lastmod: 2025-03-07T15:15:00+08:00
 draft: false
-authorLink: "https://github.com/faimin"
 description: "记录React Native学习过程中的一点收获"
 tags: ["ReactNative"]
 categories: ["学习笔记"]

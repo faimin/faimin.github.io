@@ -3,7 +3,6 @@ title: "FSPlayer 画中画实现原理"
 date: 2026-12-07T17:40:00+08:00
 lastmod: 2026-12-07T17:40:00+08:00
 draft: false
-authorLink: "https://github.com/faimin"
 description: "本文是 Kimi 对 [FSPlayer](https://github.com/debugly/fsplayer) 画中画实现的分析"
 tags: ["iOS", "Picture-in-Picture", "画中画", "PiP", "实现原理"]
 categories: ["实现原理"]

@@ -281,6 +281,8 @@
 - [PixWit](https://github.com/yun-cun-li/PixWit)
 - [jietuba](https://github.com/1003129155/jietuba) - Windows
 - [Shotnix](https://github.com/OMARVII/Shotnix)
+- [MSip](https://github.com/xy-tuoren/MSnip) - Swift
+- [ObMyShot](https://github.com/MMFoundation/OhMyShot) - Swift
 
 ### 窗口管理
 

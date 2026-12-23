@@ -1,8 +1,10 @@
 # Git备忘录
 
+> Git不常用命令备忘录
 
-
-<!--more-->
+URL: https://faimin.github.io/git%E5%A4%87%E5%BF%98%E5%BD%95/
+Published: 2024-09-07
+Last modified: 2026-07-05
 
 ## Git备忘录
 

@@ -1,13 +1,13 @@
 # HTTPS加密过程
 
+URL: https://faimin.github.io/https%E5%8A%A0%E5%AF%86%E8%BF%87%E7%A8%8B/
+Published: 2024-08-22
 
 HTTPS加密过程
 
-<!--more-->
-
 ## HTTPS加密过程
 
-{{< bilibili id=BV1w4411m7GL p=1 >}}
+[Bilibili BV1w4411m7GL](https://www.bilibili.com/video/BV1w4411m7GL/)
 
 发送HTTPS请求首先要进行SSL/TLS握手，握手过程大致如下：
 
@@ -18,5 +18,3 @@ HTTPS加密过程
     5. 双方根据以上交互的信息（比如3个随机数）生成`session ticket`，用作该连接后续数据传输的加密密钥。
 
 ![](/images/network/HTTPS_TLS.webp "https_tls")
-
-

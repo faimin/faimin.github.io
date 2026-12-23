@@ -1,10 +1,12 @@
 # Block捕获原理探究
 
+> 探索block变量捕获的原理
+
+URL: https://faimin.github.io/block%E6%8D%95%E8%8E%B7%E5%8E%9F%E7%90%86%E6%8E%A2%E7%A9%B6/
+Published: 2018-08-17
+Last modified: 2024-08-18
 
 探索`block`捕获外界变量的原理
-
-<!--more-->
-
 
 在此之前先介绍一下**block 基本语法**：
 
@@ -548,5 +550,3 @@ int main (int argc, const char * argv[])
 3. [iOS中的block是如何持有对象的](http://draveness.me/block-retain-object)
 4. [深入分析Objective-C block、weakself、strongself实现原理](http://www.jianshu.com/p/a5dd014edb13)
 5. [block-copy](http://www.galloway.me.uk/2013/05/a-look-inside-blocks-episode-3-block-copy/)
-
-

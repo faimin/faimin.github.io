@@ -1,7 +1,10 @@
 # Swift学习笔记
 
+> Swift笔记
 
-<!--more-->
+URL: https://faimin.github.io/swift%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/
+Published: 2016-03-01
+Last modified: 2020-11-18
 
 ## 函数
 
@@ -485,4 +488,3 @@
 - [Swift中枚举高级用法与实践](http://swift.gg/2015/11/20/advanced-practical-enum-examples/)
 - [Unowned 还是 Weak？生命周期和性能对比](http://swift.gg/2017/05/16/unowned-or-weak-lifetime-and-performance/)
 - [所有权宣言 - Swift 官方文章 Ownership Manifesto 译文评注版](https://onevcat.com/2017/02/ownership/)
-

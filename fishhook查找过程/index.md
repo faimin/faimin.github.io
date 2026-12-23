@@ -1,9 +1,9 @@
 # fishhook查找过程
 
+URL: https://faimin.github.io/fishhook%E6%9F%A5%E6%89%BE%E8%BF%87%E7%A8%8B/
+Published: 2024-08-24
 
 fishhook实现原理
-
-<!--more-->
 
 ## 背景
 
@@ -43,5 +43,3 @@ C语言是门静态语言，在编译期就确定了函数地址，而系统的�
 
 - [mach-o got表介绍](https://mp.weixin.qq.com/s/zIlYqfx99xK7QQUJCGUQ_g)
 - [图解fishhook原理](https://mp.weixin.qq.com/s/dcQrR4knN0aGDPy2hsrgmg)
-
-

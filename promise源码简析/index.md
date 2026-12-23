@@ -1,9 +1,9 @@
 # Promise源码简析
 
+URL: https://faimin.github.io/promise%E6%BA%90%E7%A0%81%E7%AE%80%E6%9E%90/
+Published: 2019-02-13
 
 简析几个 `Promise` 开源库的实现
-
-<!--more-->
 
 > `Promise`思想的开源库其实有很多，这里仅简单分析下[Bolts](https://github.com/BoltsFramework/Bolts-ObjC)、[PromiseKit](https://github.com/mxcl/PromiseKit)、[promises](https://github.com/google/promises)
 
@@ -439,5 +439,3 @@ static void PMKResolve(PMKPromise *this, id result) {
 ## 参考：
 
 - [iOS如何优雅的处理“回调地狱Callback hell”(一)——使用PromiseKit](https://www.jianshu.com/p/f060cfd52f17)
-
-

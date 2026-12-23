@@ -1,7 +1,10 @@
 # 优秀文章
 
+> 面试准备
 
-<!--more-->
+URL: https://faimin.github.io/%E5%A4%87%E6%88%98%E8%B5%84%E6%96%99/
+Published: 2022-10-25
+Last modified: 2023-08-17
 
 ## 优秀文章
 
@@ -59,7 +62,7 @@
 - [Web技术（六）：QUIC 是如何解决TCP 性能瓶颈的？](https://blog.csdn.net/m0_37621078/article/details/106506532)
 - [一条视频讲清楚TCP协议与UDP协议-什么是三次握手与四次挥手](https://www.bilibili.com/video/BV1kV411j7hA/)
 
-    {{< bilibili id=BV1kV411j7hA p=1 >}}
+    [Bilibili BV1kV411j7hA](https://www.bilibili.com/video/BV1kV411j7hA/)
 
 ### Swift
 
@@ -378,6 +381,3 @@ func radixSort(_ nums: [Int]) -> [Int] {
 - [#405 十进制转十六进制](https://leetcode.cn/problems/convert-a-number-to-hexadecimal/)
 - [#215 数组中第K个最大的元素](https://leetcode.cn/problems/kth-largest-element-in-an-array/)
 - [#面试题02.08 环路检测](https://leetcode.cn/problems/linked-list-cycle-lcci/)
-
-
-

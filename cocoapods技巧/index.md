@@ -1,10 +1,10 @@
 # CocoaPods笔记
 
+URL: https://faimin.github.io/cocoapods%E6%8A%80%E5%B7%A7/
+Published: 2016-11-21
+Last modified: 2025-12-29
 
 `CocoaPods`笔记
-
-<!--more-->
-
 
 ## 1、The `master` repo requires CocoaPods 1.0.0 - (currently using 0.38.2)
 
@@ -592,4 +592,3 @@ end
 - [开启 Cocoapods 新选项，加快项目索引速度](https://kemchenj.github.io/2019-05-31/)
 
 - [Flipper](https://fbflipper.com/docs/getting-started/ios-native/)
-

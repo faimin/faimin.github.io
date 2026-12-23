@@ -1,7 +1,10 @@
 # Swift解惑
 
+> 记录Swift语言中的一些疑惑
 
-<!--more-->
+URL: https://faimin.github.io/swift%E8%A7%A3%E6%83%91/
+Published: 2022-07-26
+Last modified: 2024-01-14
 
 ## Swift分析利器
 

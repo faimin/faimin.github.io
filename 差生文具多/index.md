@@ -1,7 +1,10 @@
 # 差生文具多
 
+> 工欲善其事，必先利其器
 
-<!--more-->
+URL: https://faimin.github.io/%E5%B7%AE%E7%94%9F%E6%96%87%E5%85%B7%E5%A4%9A/
+Published: 2022-08-29
+Last modified: 2026-12-23
 
 ## 简介
 
@@ -540,6 +543,7 @@
 - [maestro](https://github.com/mobile-dev-inc/maestro)
 - [Detox](https://github.com/wix/Detox)
 - [xcbeautify](https://github.com/cpisciotta/xcbeautify)
+- [xcsift](https://github.com/ldomaradzki/xcsift)
 - [xcpretty](https://github.com/xcpretty/xcpretty)
 - [pipelight](https://github.com/pipelight/pipelight)
 - [wrkflw](https://github.com/bahdotsh/wrkflw) - 本地运行Github Action
@@ -909,4 +913,3 @@
 
 - [HellGithub](https://hellogithub.com/)
 - [老胡的周刊](https://weekly.howie6879.cn/soft/mac.html)
-

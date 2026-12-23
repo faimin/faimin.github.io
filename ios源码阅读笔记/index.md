@@ -1,9 +1,10 @@
 # iOS源码阅读笔记
 
+URL: https://faimin.github.io/ios%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/
+Published: 2022-06-09
+Last modified: 2022-10-12
 
 源码学习笔记
-
-<!--more-->
 
 ## 平台宏
 

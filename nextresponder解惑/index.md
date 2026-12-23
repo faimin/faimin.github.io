@@ -1,7 +1,9 @@
 # NextResponder
 
+> childController的nextResponder是谁？
 
-<!--more-->
+URL: https://faimin.github.io/nextresponder%E8%A7%A3%E6%83%91/
+Published: 2022-09-19
 
 在这里就不介绍事件响应链了，想必大家很清楚，如果有朋友印象模糊了，推荐看看[iOS触摸事件全家桶](https://www.jianshu.com/p/c294d1bd963d)这篇文章。
 

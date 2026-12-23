@@ -1,9 +1,12 @@
 # ReactiveCocoa部分简析
 
+> 简析`ReactiveCocoa`中的几个函数
+
+URL: https://faimin.github.io/reactivecocoa%E5%87%BD%E6%95%B0%E5%AE%9E%E7%8E%B0%E7%AE%80%E6%9E%90/
+Published: 2016-10-01
+Last modified: 2022-08-27
 
 简析`ReactiveCocoa`中的几个函数
-
-<!--more-->
 
 ## flattenMap 与 map
 
@@ -327,9 +330,3 @@
 ## 推荐
 
 - [FRPCheatSheeta](https://github.com/ValiantCat/FRPCheatSheeta)
-
-
-
-
-
-

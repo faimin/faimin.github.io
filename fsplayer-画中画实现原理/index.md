@@ -1,11 +1,13 @@
 # FSPlayer 画中画实现原理
 
+> 本文是 Kimi 对 [FSPlayer](https://github.com/debugly/fsplayer) 画中画实现的分析
+
+URL: https://faimin.github.io/fsplayer-%E7%94%BB%E4%B8%AD%E7%94%BB%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86/
+Published: 2026-12-07
 
 **Picture-in-Picture**实现
 
-<!--more-->
-
-  >本文是 Kimi 对 [FSPlayer](https://github.com/debugly/fsplayer) 画中画的分析
+>本文是 Kimi 对 [FSPlayer](https://github.com/debugly/fsplayer) 画中画的分析
 
 
 ## FSPlayer 画中画实现架构

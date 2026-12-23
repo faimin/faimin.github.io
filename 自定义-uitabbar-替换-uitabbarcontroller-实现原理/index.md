@@ -1,5 +1,9 @@
 # 自定义 UITabBar 替换 UITabBarController 实现原理
 
+> 从私有 KVC 替换系统 tabBar，到保留 UITabBarController、隐藏原生底栏并由独立视图自绘底栏的架构演进
+
+URL: https://faimin.github.io/%E8%87%AA%E5%AE%9A%E4%B9%89-uitabbar-%E6%9B%BF%E6%8D%A2-uitabbarcontroller-%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86/
+Published: 2026-12-19
 
 项目里常常需要把 `UITabBarController` 默认的底栏换成设计稿的样式：自定义背景、渐变、选中光效、远程主题底图、特殊角标，甚至不同的点击与双击语义。
 
@@ -9,8 +13,6 @@
 2. **公开 API 共存**：继续让 `UITabBarController` 管理页面和导航栈，原生 `tabBar` 仍归 UIKit 所有，只用公开 API 把它隐藏；自定义底栏则是一个普通 `UIView`，由控制器负责挂载、布局、转场协调和安全区补偿。
 
 本文以主 Tab 底栏从私有替换迁移为独立自绘视图的实践为例，拆解第二种方案的实现原理与关键细节。
-
-<!--more-->
 
 ## 一、私有替换的老路为什么越来越难走
 
@@ -325,4 +327,3 @@ flowchart TD
 - **控制器作为唯一协调者**，统一处理选中同步、显隐合并、转场动画、安全区补偿和配置变化。
 
 本质上，这是把“偷梁换柱”变成“各司其职”：系统的归系统，绘制的归绘制，协调的归控制器。这样既保留了原有交互与外观，也能更平稳地面对后续的 UIKit 系统升级。
-

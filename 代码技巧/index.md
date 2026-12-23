@@ -1,9 +1,10 @@
 # 代码技巧
 
- 
+> 代码技巧
 
-<!--more-->
-
+URL: https://faimin.github.io/%E4%BB%A3%E7%A0%81%E6%8A%80%E5%B7%A7/
+Published: 2018-07-11
+Last modified: 2025-09-18
 
 ## 1. `GNU-C`的赋值扩展
 
@@ -514,4 +515,3 @@ func checkIfSupport(draft: Data, isSingle: UnsafeMutablePointer<Bool>? = nil) ->
 - [C语言有什么奇淫技巧](https://www.zhihu.com/question/27417946)
 
 - [iOS 摸鱼周报 #56](https://zhangferry.com/2022/06/09/iOSWeeklyLearning_56/)
-

@@ -1,8 +1,10 @@
 # Jenkins笔记
 
+> Jenkins踩坑记录
 
-<!--more-->
-
+URL: https://faimin.github.io/jenkins%E7%AC%94%E8%AE%B0/
+Published: 2020-04-18
+Last modified: 2022-08-27
 
 ## 1、`homebrew`安装的`Jenkins`无法通过`IP`访问
 

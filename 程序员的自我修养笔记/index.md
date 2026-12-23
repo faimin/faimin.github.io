@@ -1,11 +1,11 @@
 # 《程序员的自我修养》笔记
 
-
-<!--more-->
+URL: https://faimin.github.io/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E8%87%AA%E6%88%91%E4%BF%AE%E5%85%BB%E7%AC%94%E8%AE%B0/
+Published: 2022-09-22
 
 ## 视频
 
-{{< bilibili id=BV1xf4y127AJ p=1 >}}
+[Bilibili BV1xf4y127AJ](https://www.bilibili.com/video/BV1xf4y127AJ/)
 
 ## 笔记
 
@@ -23,4 +23,3 @@
     b.由于编译过程中不会给符号分配地址，所以链接阶段要进行符号重定位（数据符号替换成真正的地址，函数符号替换成与下一行指令地址的偏移量）；
 
 ![](/images/compile/compile_process.png "编译流程")
-

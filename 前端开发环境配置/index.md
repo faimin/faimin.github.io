@@ -1,9 +1,9 @@
 # 前端开发环境配置
 
+URL: https://faimin.github.io/%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE/
+Published: 2024-01-30
 
 前端开发环境配置踩坑记录
-
-<!--more-->
 
 ## 问题
 
@@ -109,5 +109,3 @@ node_modules/.pnpm/canvas@2.11.2_encoding@0.1.13/node_modules/canvas: Running in
 ```bash
 yarn config set nodeLinker node-modules
 ``` 
-
-

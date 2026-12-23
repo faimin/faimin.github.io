@@ -1,7 +1,10 @@
 # React笔记
 
+> 记录React Native学习过程中的一点收获
 
-<!--more-->
+URL: https://faimin.github.io/react%E7%AC%94%E8%AE%B0/
+Published: 2024-01-14
+Last modified: 2025-03-07
 
 ## Q：JSON转JavaScript对象时自定义key
 

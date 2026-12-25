@@ -11,7 +11,7 @@ images: []
 featuredImage: "/images/block/milim.jpg"
 featuredImagePreview: "/images/block/milim.jpg"
 
-lightgallery: true
+lightbox: true
 
 ---
 
